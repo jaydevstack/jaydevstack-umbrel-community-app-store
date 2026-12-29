@@ -12,7 +12,7 @@ services:
       - "host.docker.internal:host-gateway"
     
   server:
-    image: jaydevstack/miner-radar:v0.1.2@sha256:fe7f94d70a294ca907c0a02dc3e506a54d805a1e721b30e058443269b41a6b25
+    image: jaydevstack/miner-radar:v0.1.3@sha256:dd5d4f5cc4d3379e98cb8aae98e98c8f73e322c8e1c407f707ae5b40661af75a
     init: true
     restart: on-failure
     stop_grace_period: 1m
