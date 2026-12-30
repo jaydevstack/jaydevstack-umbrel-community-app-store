@@ -4,18 +4,13 @@ services:
 
   app_proxy:
     environment:
-      # Server uses host network mode to access LAN miners
-      # Connect via host.docker.internal which maps to host
-      APP_HOST: host.docker.internal
+      APP_HOST: jaydevstack-store-miner-radar_server_1
       APP_PORT: 3000
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
     
   server:
     image: jaydevstack/miner-radar:v0.1.4@sha256:53344e341a64c6527c322425350750ce14bcfd8904c74942b9a439ca7e1a2029
     init: true
     restart: on-failure
     stop_grace_period: 1m
-    network_mode: host
     volumes:
       - ${APP_DATA_DIR}/data:/data
