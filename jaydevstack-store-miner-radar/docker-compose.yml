@@ -8,7 +8,7 @@ services:
       APP_PORT: 3000
     
   server:
-    image: jaydevstack/miner-radar:v0.1.4@sha256:53344e341a64c6527c322425350750ce14bcfd8904c74942b9a439ca7e1a2029
+    image: jaydevstack/miner-radar:v0.1.5@sha256:880aa6725f382f1b5679baec3b870e7ffdee650b74b05e31a4e102c4a702c103
     init: true
     restart: on-failure
     stop_grace_period: 1m
